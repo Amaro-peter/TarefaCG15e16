@@ -2,6 +2,10 @@
 #define CAMERA_H
 
 #include "hittable.h"
+#include "ray.h"
+#include "camera.h"
+#include "interval.h"
+#include "color.h"
 
 class camera {
   public:
